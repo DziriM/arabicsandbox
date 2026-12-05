@@ -1,0 +1,1832 @@
+{
+ "_aide": "Sens français des lemmes, par racine. 'forme' : forme canonique à afficher quand le lemme du corpus est conjugué. 'masquer' : lemme ignoré. Pour ajouter une racine, ajoute un bloc ici puis relance RootsBuilder.",
+ "racines": [
+  {
+   "racine": "كتب",
+   "sens": "écrire",
+   "lemmes": [
+    {
+     "lemme": "كِتاب",
+     "sens": "livre, écrit ; l'Écriture"
+    },
+    {
+     "lemme": "كَتَبَ",
+     "sens": "écrire ; prescrire"
+    },
+    {
+     "lemme": "كاتِب",
+     "sens": "scribe, celui qui écrit"
+    },
+    {
+     "lemme": "مَكْتُوب",
+     "sens": "écrit, consigné"
+    },
+    {
+     "lemme": "كاتِبُ",
+     "sens": "conclure un contrat d'affranchissement (avec un esclave)",
+     "forme": "كاتَبَ"
+    },
+    {
+     "lemme": "اكْتَتَبَ",
+     "sens": "se faire écrire, faire copier"
+    },
+    {
+     "lemme": "كِتابِي",
+     "masquer": true
+    }
+   ]
+  },
+  {
+   "racine": "علم",
+   "sens": "savoir, connaître",
+   "lemmes": [
+    {
+     "lemme": "عَلِمَ",
+     "sens": "savoir, connaître"
+    },
+    {
+     "lemme": "عَلِيم",
+     "sens": "omniscient, qui sait tout"
+    },
+    {
+     "lemme": "عِلْم",
+     "sens": "science, savoir"
+    },
+    {
+     "lemme": "عالَم",
+     "sens": "monde (al-'âlamîn : les mondes)"
+    },
+    {
+     "lemme": "أَعْلَم",
+     "sens": "plus savant, qui sait le mieux"
+    },
+    {
+     "lemme": "عَلَّمَ",
+     "sens": "enseigner (faire savoir)"
+    },
+    {
+     "lemme": "عالِم",
+     "sens": "savant, celui qui sait"
+    },
+    {
+     "lemme": "مَعْلُوم",
+     "sens": "connu, déterminé"
+    },
+    {
+     "lemme": "عَلّام",
+     "sens": "grand connaisseur"
+    },
+    {
+     "lemme": "يَتَعَلَّمُ",
+     "sens": "apprendre (se faire enseigner)",
+     "forme": "تَعَلَّمَ"
+    },
+    {
+     "lemme": "مَعْلُومَة",
+     "sens": "(fém.) connue, déterminée"
+    },
+    {
+     "lemme": "أَعْلام",
+     "sens": "(pl.) montagnes, hauts repères"
+    },
+    {
+     "lemme": "عَلامَة",
+     "sens": "signe, repère"
+    },
+    {
+     "lemme": "مُعَلَّم",
+     "sens": "instruit (à qui l'on a fait apprendre)"
+    }
+   ]
+  },
+  {
+   "racine": "عمل",
+   "sens": "faire, œuvrer",
+   "lemmes": [
+    {
+     "lemme": "عَمِلَ",
+     "sens": "faire, accomplir, œuvrer"
+    },
+    {
+     "lemme": "عَمَل",
+     "sens": "œuvre, action"
+    },
+    {
+     "lemme": "عامِل",
+     "sens": "celui qui œuvre, travailleur"
+    },
+    {
+     "lemme": "عامِلَة",
+     "sens": "(fém.) qui peine, qui s'active"
+    }
+   ]
+  },
+  {
+   "racine": "كفر",
+   "sens": "couvrir, renier, être ingrat",
+   "lemmes": [
+    {
+     "lemme": "كَفَرَ",
+     "sens": "renier, ne pas croire ; être ingrat"
+    },
+    {
+     "lemme": "كافِر",
+     "sens": "mécréant, négateur"
+    },
+    {
+     "lemme": "كُفْر",
+     "sens": "mécréance, reniement"
+    },
+    {
+     "lemme": "كَفَّرَ",
+     "sens": "effacer, expier (les fautes)"
+    },
+    {
+     "lemme": "كَفُور",
+     "sens": "très ingrat"
+    },
+    {
+     "lemme": "كَفّار",
+     "sens": "grand négateur, très ingrat"
+    },
+    {
+     "lemme": "كَفّارَة",
+     "sens": "expiation"
+    },
+    {
+     "lemme": "كُفُور",
+     "sens": "ingratitude, refus obstiné"
+    },
+    {
+     "lemme": "كافِرَة",
+     "sens": "(fém.) mécréante"
+    },
+    {
+     "lemme": "كُفْران",
+     "sens": "reniement, ingratitude"
+    },
+    {
+     "lemme": "كَوافِر",
+     "sens": "(pl.) femmes mécréantes"
+    },
+    {
+     "lemme": "كافُور",
+     "sens": "camphre"
+    },
+    {
+     "lemme": "أَكْفَرَ",
+     "sens": "(exclamatif) combien il est ingrat !"
+    }
+   ]
+  },
+  {
+   "racine": "ظلم",
+   "sens": "léser, être injuste ; obscurité",
+   "lemmes": [
+    {
+     "lemme": "ظالِم",
+     "sens": "injuste, oppresseur"
+    },
+    {
+     "lemme": "ظَلَمَ",
+     "sens": "léser, être injuste"
+    },
+    {
+     "lemme": "ظُلُمَة",
+     "sens": "ténèbres (souvent au pluriel ظُلُمات)"
+    },
+    {
+     "lemme": "ظُلْم",
+     "sens": "injustice"
+    },
+    {
+     "lemme": "أَظْلَم",
+     "sens": "plus injuste"
+    },
+    {
+     "lemme": "ظَلّام",
+     "sens": "très injuste"
+    },
+    {
+     "lemme": "ظالِمَة",
+     "sens": "(fém.) injuste (une cité injuste)"
+    },
+    {
+     "lemme": "ظالِمِي",
+     "masquer": true
+    },
+    {
+     "lemme": "مُظْلِم",
+     "sens": "plongé dans l'obscurité"
+    },
+    {
+     "lemme": "ظَلُوم",
+     "sens": "très injuste"
+    },
+    {
+     "lemme": "أَظْلَمَ",
+     "sens": "s'assombrir, plonger dans l'obscurité"
+    },
+    {
+     "lemme": "مَظْلُوم",
+     "sens": "victime d'injustice"
+    }
+   ]
+  },
+  {
+   "racine": "نصر",
+   "sens": "secourir, aider",
+   "lemmes": [
+    {
+     "lemme": "نَصَرَ",
+     "sens": "secourir, aider"
+    },
+    {
+     "lemme": "نَصِير",
+     "sens": "secoureur, protecteur"
+    },
+    {
+     "lemme": "نَصْر",
+     "sens": "secours, victoire"
+    },
+    {
+     "lemme": "نَصْرانِيّ",
+     "sens": "chrétien"
+    },
+    {
+     "lemme": "ناصِر",
+     "sens": "celui qui secourt"
+    },
+    {
+     "lemme": "انتَصَرَ",
+     "sens": "se défendre, obtenir réparation"
+    },
+    {
+     "lemme": "مُنتَصِر",
+     "sens": "qui se défend, qui triomphe"
+    },
+    {
+     "lemme": "اسْتَنصَرَ",
+     "sens": "demander du secours"
+    },
+    {
+     "lemme": "مَنصُور",
+     "sens": "secouru, assisté"
+    },
+    {
+     "lemme": "تَناصَرُ",
+     "sens": "s'entraider",
+     "forme": "تَناصَرَ"
+    }
+   ]
+  },
+  {
+   "racine": "خلق",
+   "sens": "créer",
+   "lemmes": [
+    {
+     "lemme": "خَلَقَ",
+     "sens": "créer"
+    },
+    {
+     "lemme": "خَلْق",
+     "sens": "création, créatures"
+    },
+    {
+     "lemme": "خالِق",
+     "sens": "créateur"
+    },
+    {
+     "lemme": "خَلاق",
+     "sens": "part (dans l'au-delà)"
+    },
+    {
+     "lemme": "خَلّاق",
+     "sens": "grand Créateur"
+    },
+    {
+     "lemme": "مُخَلَّقَة",
+     "sens": "(fém.) formée (embryon)"
+    },
+    {
+     "lemme": "خُلُق",
+     "sens": "caractère, mœurs ; coutume"
+    },
+    {
+     "lemme": "اخْتِلاق",
+     "sens": "invention, fabrication (d'un mensonge)"
+    }
+   ]
+  },
+  {
+   "racine": "ذكر",
+   "sens": "se souvenir, mentionner",
+   "lemmes": [
+    {
+     "lemme": "ذَكَرَ",
+     "sens": "se souvenir, mentionner, invoquer"
+    },
+    {
+     "lemme": "ذِكْر",
+     "sens": "rappel, mention, invocation"
+    },
+    {
+     "lemme": "تَذَكَّرَ",
+     "sens": "se rappeler, méditer"
+    },
+    {
+     "lemme": "ذِكْرَى",
+     "sens": "rappel, souvenir"
+    },
+    {
+     "lemme": "ذُكِّرَ",
+     "sens": "rappeler, exhorter",
+     "forme": "ذَكَّرَ"
+    },
+    {
+     "lemme": "ذَكَر",
+     "sens": "mâle"
+    },
+    {
+     "lemme": "تَذْكِرَة",
+     "sens": "rappel, exhortation"
+    },
+    {
+     "lemme": "مُدَّكِر",
+     "sens": "qui médite, qui tire la leçon"
+    },
+    {
+     "lemme": "ذاكِر",
+     "sens": "celui qui invoque, qui se souvient"
+    },
+    {
+     "lemme": "تَذْكِير",
+     "sens": "fait de rappeler, exhortation"
+    },
+    {
+     "lemme": "ادَّكَرَ",
+     "sens": "se souvenir (après un temps)"
+    },
+    {
+     "lemme": "ذاكِرَة",
+     "sens": "(fém.) celle qui invoque"
+    },
+    {
+     "lemme": "مَذْكُور",
+     "sens": "mentionné, dont on parle"
+    },
+    {
+     "lemme": "مُذَكِّر",
+     "sens": "celui qui rappelle, qui exhorte"
+    }
+   ]
+  },
+  {
+   "racine": "حكم",
+   "sens": "juger, trancher ; sagesse",
+   "lemmes": [
+    {
+     "lemme": "حَكِيم",
+     "sens": "sage"
+    },
+    {
+     "lemme": "حَكَمَ",
+     "sens": "juger, trancher"
+    },
+    {
+     "lemme": "حُكْم",
+     "sens": "jugement, autorité"
+    },
+    {
+     "lemme": "حِكْمَة",
+     "sens": "sagesse"
+    },
+    {
+     "lemme": "حاكِم",
+     "sens": "juge"
+    },
+    {
+     "lemme": "حَكَم",
+     "sens": "arbitre"
+    },
+    {
+     "lemme": "مُحْكَمَة",
+     "sens": "(fém.) claire, sans ambiguïté (des versets)"
+    },
+    {
+     "lemme": "يُحَكِّمُ",
+     "sens": "prendre pour juge",
+     "forme": "حَكَّمَ"
+    },
+    {
+     "lemme": "أُحْكِمَتْ",
+     "sens": "parfaire, rendre solide",
+     "forme": "أَحْكَمَ"
+    },
+    {
+     "lemme": "أَحْكَم",
+     "sens": "le plus juste des juges"
+    },
+    {
+     "lemme": "حُكّام",
+     "sens": "(pl.) juges, gouvernants"
+    },
+    {
+     "lemme": "يَتَحاكَمُ",
+     "sens": "recourir à l'arbitrage de",
+     "forme": "تَحاكَمَ"
+    }
+   ]
+  },
+  {
+   "racine": "رزق",
+   "sens": "pourvoir, subvenir",
+   "lemmes": [
+    {
+     "lemme": "رَزَقَ",
+     "sens": "pourvoir, accorder la subsistance"
+    },
+    {
+     "lemme": "رِزْق",
+     "sens": "subsistance, provision"
+    },
+    {
+     "lemme": "رازِق",
+     "sens": "pourvoyeur"
+    },
+    {
+     "lemme": "رَزّاق",
+     "sens": "le grand Pourvoyeur"
+    }
+   ]
+  },
+  {
+   "racine": "صبر",
+   "sens": "patienter, endurer",
+   "lemmes": [
+    {
+     "lemme": "صَبَرَ",
+     "sens": "patienter, endurer"
+    },
+    {
+     "lemme": "صابِر",
+     "sens": "endurant, patient"
+    },
+    {
+     "lemme": "صَبْر",
+     "sens": "patience, endurance"
+    },
+    {
+     "lemme": "صَبّار",
+     "sens": "très endurant"
+    },
+    {
+     "lemme": "اصْطَبِرْ",
+     "sens": "persévérer avec constance",
+     "forme": "اصْطَبَرَ"
+    },
+    {
+     "lemme": "صابِرَة",
+     "sens": "(fém.) endurante"
+    },
+    {
+     "lemme": "صابِرُ",
+     "sens": "rivaliser d'endurance",
+     "forme": "صابَرَ"
+    }
+   ]
+  },
+  {
+   "racine": "شكر",
+   "sens": "remercier, être reconnaissant",
+   "lemmes": [
+    {
+     "lemme": "شَكَرَ",
+     "sens": "remercier, être reconnaissant"
+    },
+    {
+     "lemme": "شاكِر",
+     "sens": "reconnaissant"
+    },
+    {
+     "lemme": "شَكُور",
+     "sens": "très reconnaissant"
+    },
+    {
+     "lemme": "مَشْكُور",
+     "sens": "agréé, récompensé"
+    },
+    {
+     "lemme": "شُكُور",
+     "sens": "gratitude"
+    },
+    {
+     "lemme": "شُكْر",
+     "sens": "gratitude, remerciement"
+    }
+   ]
+  },
+  {
+   "racine": "عبد",
+   "sens": "servir, adorer",
+   "lemmes": [
+    {
+     "lemme": "عَبْد",
+     "sens": "serviteur"
+    },
+    {
+     "lemme": "عَبَدَ",
+     "sens": "adorer, servir"
+    },
+    {
+     "lemme": "عابِد",
+     "sens": "adorateur"
+    },
+    {
+     "lemme": "عِبادَت",
+     "sens": "adoration, culte",
+     "forme": "عِبادَة"
+    },
+    {
+     "lemme": "عَبَّد",
+     "sens": "asservir, réduire en esclavage",
+     "forme": "عَبَّدَ"
+    },
+    {
+     "lemme": "عابِدَة",
+     "sens": "(fém.) adoratrice"
+    }
+   ]
+  },
+  {
+   "racine": "قتل",
+   "sens": "tuer ; combattre",
+   "lemmes": [
+    {
+     "lemme": "قَتَلَ",
+     "sens": "tuer"
+    },
+    {
+     "lemme": "قاتَلَ",
+     "sens": "combattre (contre quelqu'un)"
+    },
+    {
+     "lemme": "قِتال",
+     "sens": "combat"
+    },
+    {
+     "lemme": "قَتْل",
+     "sens": "meurtre, mise à mort"
+    },
+    {
+     "lemme": "اقْتَتَلَ",
+     "sens": "s'entretuer, se combattre"
+    },
+    {
+     "lemme": "قُتِّلُ",
+     "sens": "massacrer",
+     "forme": "قَتَّلَ"
+    },
+    {
+     "lemme": "قَتْلَى",
+     "sens": "(pl.) tués"
+    },
+    {
+     "lemme": "تَقْتِيل",
+     "sens": "massacre"
+    }
+   ]
+  },
+  {
+   "racine": "كذب",
+   "sens": "mentir",
+   "lemmes": [
+    {
+     "lemme": "كَذَّبَ",
+     "sens": "traiter de menteur, démentir"
+    },
+    {
+     "lemme": "كَذِب",
+     "sens": "mensonge"
+    },
+    {
+     "lemme": "كاذِب",
+     "sens": "menteur"
+    },
+    {
+     "lemme": "مُكَذِّب",
+     "sens": "négateur, qui dément"
+    },
+    {
+     "lemme": "كَذَبَ",
+     "sens": "mentir"
+    },
+    {
+     "lemme": "كَذّاب",
+     "sens": "grand menteur"
+    },
+    {
+     "lemme": "كِذّاب",
+     "sens": "fait de démentir, de traiter de mensonge"
+    },
+    {
+     "lemme": "مَكْذُوب",
+     "sens": "démenti (une promesse non mensongère : غَيْر مَكْذُوب)"
+    },
+    {
+     "lemme": "تَكْذِيب",
+     "sens": "démenti, négation"
+    }
+   ]
+  },
+  {
+   "racine": "نزل",
+   "sens": "descendre",
+   "lemmes": [
+    {
+     "lemme": "أَنزَلَ",
+     "sens": "faire descendre, révéler"
+    },
+    {
+     "lemme": "نَزَّلَ",
+     "sens": "faire descendre (peu à peu), révéler"
+    },
+    {
+     "lemme": "تَنزِيل",
+     "sens": "révélation, descente"
+    },
+    {
+     "lemme": "نُزُل",
+     "sens": "hospitalité, lieu d'accueil"
+    },
+    {
+     "lemme": "تَنَزَّلَتْ",
+     "sens": "descendre (peu à peu)",
+     "forme": "تَنَزَّلَ"
+    },
+    {
+     "lemme": "نَزَلَ",
+     "sens": "descendre"
+    },
+    {
+     "lemme": "مُنزِل",
+     "sens": "celui qui fait descendre"
+    },
+    {
+     "lemme": "مُنزَل",
+     "sens": "descendu, révélé"
+    },
+    {
+     "lemme": "مَنازِل",
+     "sens": "(pl.) demeures, stations (de la lune)"
+    },
+    {
+     "lemme": "مُنَزِّل",
+     "sens": "celui qui fait descendre"
+    },
+    {
+     "lemme": "مُنَزَّل",
+     "sens": "descendu, révélé"
+    },
+    {
+     "lemme": "نَزْلَة",
+     "sens": "une descente, une fois"
+    }
+   ]
+  },
+  {
+   "racine": "رحم",
+   "sens": "miséricorde ; matrice",
+   "lemmes": [
+    {
+     "lemme": "رَحِيم",
+     "sens": "miséricordieux"
+    },
+    {
+     "lemme": "رَحْمَة",
+     "sens": "miséricorde"
+    },
+    {
+     "lemme": "رَحْمٰن",
+     "sens": "le Tout Miséricordieux"
+    },
+    {
+     "lemme": "رَحِمَ",
+     "sens": "faire miséricorde"
+    },
+    {
+     "lemme": "أَرْحام",
+     "sens": "(pl.) matrices ; liens de parenté"
+    },
+    {
+     "lemme": "راحِم",
+     "sens": "celui qui fait miséricorde"
+    },
+    {
+     "lemme": "أَرْحَم",
+     "sens": "le plus miséricordieux"
+    },
+    {
+     "lemme": "رُحْم",
+     "sens": "tendresse, affection"
+    },
+    {
+     "lemme": "مَرْحَمَة",
+     "sens": "compassion"
+    }
+   ]
+  },
+  {
+   "racine": "غفر",
+   "sens": "couvrir, pardonner",
+   "lemmes": [
+    {
+     "lemme": "غَفُور",
+     "sens": "très pardonneur"
+    },
+    {
+     "lemme": "غَفَرَ",
+     "sens": "pardonner"
+    },
+    {
+     "lemme": "اسْتَغْفَرَ",
+     "sens": "demander pardon"
+    },
+    {
+     "lemme": "مَغْفِرَة",
+     "sens": "pardon"
+    },
+    {
+     "lemme": "غَفّار",
+     "sens": "grand pardonneur"
+    },
+    {
+     "lemme": "غافِر",
+     "sens": "celui qui pardonne"
+    },
+    {
+     "lemme": "غُفْران",
+     "sens": "pardon"
+    },
+    {
+     "lemme": "مُسْتَغْفِر",
+     "sens": "celui qui demande pardon"
+    },
+    {
+     "lemme": "اسْتِغْفار",
+     "sens": "demande de pardon"
+    }
+   ]
+  },
+  {
+   "racine": "سلم",
+   "sens": "paix, intégrité ; se soumettre",
+   "lemmes": [
+    {
+     "lemme": "سَلام",
+     "sens": "paix, salut"
+    },
+    {
+     "lemme": "مُسْلِم",
+     "sens": "musulman, soumis (à Dieu)"
+    },
+    {
+     "lemme": "أَسْلَمَ",
+     "sens": "se soumettre, embrasser l'islam"
+    },
+    {
+     "lemme": "إِسْلام",
+     "sens": "islam, soumission"
+    },
+    {
+     "lemme": "سَلَّمَ",
+     "sens": "saluer ; remettre ; préserver"
+    },
+    {
+     "lemme": "سَلَم",
+     "sens": "soumission ; paiement d'avance"
+    },
+    {
+     "lemme": "مُسَلَّمَة",
+     "sens": "(fém.) remise (une indemnité) ; sans défaut"
+    },
+    {
+     "lemme": "مُسْلِمَة",
+     "sens": "(fém.) musulmane, soumise"
+    },
+    {
+     "lemme": "تَسْلِيم",
+     "sens": "soumission totale ; salutation"
+    },
+    {
+     "lemme": "سُلَّم",
+     "sens": "échelle"
+    },
+    {
+     "lemme": "سَلْم",
+     "sens": "paix"
+    },
+    {
+     "lemme": "سَلِيم",
+     "sens": "sain, intègre"
+    },
+    {
+     "lemme": "سِلْم",
+     "sens": "paix ; l'islam"
+    },
+    {
+     "lemme": "مُسْتَسْلِم",
+     "sens": "qui se rend, qui capitule"
+    },
+    {
+     "lemme": "سالِم",
+     "sens": "sain et sauf"
+    }
+   ]
+  },
+  {
+   "racine": "حمد",
+   "sens": "louer",
+   "lemmes": [
+    {
+     "lemme": "حَمْد",
+     "sens": "louange"
+    },
+    {
+     "lemme": "حَمِيد",
+     "sens": "digne de louange"
+    },
+    {
+     "lemme": "مُحَمَّد",
+     "sens": "Muhammad (le très loué)"
+    },
+    {
+     "lemme": "يُحْمَدُ",
+     "sens": "louer",
+     "forme": "حَمِدَ"
+    },
+    {
+     "lemme": "حامِد",
+     "sens": "celui qui loue"
+    },
+    {
+     "lemme": "مَحْمُود",
+     "sens": "loué, digne de louange"
+    },
+    {
+     "lemme": "أَحْمَد",
+     "sens": "Ahmad (le plus digne de louange)"
+    }
+   ]
+  },
+  {
+   "racine": "صدق",
+   "sens": "vérité, sincérité",
+   "lemmes": [
+    {
+     "lemme": "صادِق",
+     "sens": "véridique, sincère"
+    },
+    {
+     "lemme": "مُصَدِّق",
+     "sens": "qui confirme, qui atteste"
+    },
+    {
+     "lemme": "صَدَقَ",
+     "sens": "dire vrai, être sincère"
+    },
+    {
+     "lemme": "صِدْق",
+     "sens": "vérité, sincérité"
+    },
+    {
+     "lemme": "صَدَقَة",
+     "sens": "aumône"
+    },
+    {
+     "lemme": "صَدَّقَ",
+     "sens": "croire, confirmer"
+    },
+    {
+     "lemme": "تَصَدَّقَ",
+     "sens": "faire l'aumône"
+    },
+    {
+     "lemme": "صِدِّيق",
+     "sens": "très véridique"
+    },
+    {
+     "lemme": "أَصْدَق",
+     "sens": "plus véridique"
+    },
+    {
+     "lemme": "تَصْدِيق",
+     "sens": "confirmation"
+    },
+    {
+     "lemme": "مُتَصَدِّق",
+     "sens": "celui qui fait l'aumône"
+    },
+    {
+     "lemme": "صَدِيق",
+     "sens": "ami"
+    },
+    {
+     "lemme": "صَدُقَة",
+     "sens": "dot"
+    },
+    {
+     "lemme": "صِدِّيقَة",
+     "sens": "(fém.) très véridique"
+    },
+    {
+     "lemme": "صادِقَة",
+     "sens": "(fém.) véridique"
+    },
+    {
+     "lemme": "مُتَصَدِّقَة",
+     "sens": "(fém.) celle qui fait l'aumône"
+    },
+    {
+     "lemme": "مُصَّدِّق",
+     "masquer": true
+    },
+    {
+     "lemme": "مُصَّدِّقَة",
+     "masquer": true
+    }
+   ]
+  },
+  {
+   "racine": "فتح",
+   "sens": "ouvrir",
+   "lemmes": [
+    {
+     "lemme": "فَتَحَ",
+     "sens": "ouvrir"
+    },
+    {
+     "lemme": "فَتْح",
+     "sens": "ouverture ; victoire"
+    },
+    {
+     "lemme": "اسْتَفْتَحُ",
+     "sens": "demander la victoire, l'arbitrage",
+     "forme": "اسْتَفْتَحَ"
+    },
+    {
+     "lemme": "مَفاتِح",
+     "sens": "(pl.) clés"
+    },
+    {
+     "lemme": "تُفَتَّحُ",
+     "sens": "ouvrir grand",
+     "forme": "فَتَّحَ"
+    },
+    {
+     "lemme": "فاتِح",
+     "sens": "celui qui ouvre, qui tranche"
+    },
+    {
+     "lemme": "فَتّاح",
+     "sens": "le Juge suprême (celui qui tranche)"
+    },
+    {
+     "lemme": "مُفَتَّحَة",
+     "sens": "(fém.) grandes ouvertes"
+    }
+   ]
+  },
+  {
+   "racine": "دخل",
+   "sens": "entrer",
+   "lemmes": [
+    {
+     "lemme": "دَخَلَ",
+     "sens": "entrer"
+    },
+    {
+     "lemme": "أُدْخِلَ",
+     "sens": "faire entrer",
+     "forme": "أَدْخَلَ"
+    },
+    {
+     "lemme": "مُدْخَل",
+     "sens": "entrée (lieu ou manière d'entrer)"
+    },
+    {
+     "lemme": "داخِل",
+     "sens": "celui qui entre"
+    },
+    {
+     "lemme": "دَخَل",
+     "sens": "tromperie, moyen de duperie"
+    },
+    {
+     "lemme": "مُدَّخَل",
+     "sens": "refuge (où l'on peut entrer)"
+    }
+   ]
+  },
+  {
+   "racine": "خرج",
+   "sens": "sortir",
+   "lemmes": [
+    {
+     "lemme": "أَخْرَجَ",
+     "sens": "faire sortir"
+    },
+    {
+     "lemme": "خَرَجَ",
+     "sens": "sortir"
+    },
+    {
+     "lemme": "إِخْراج",
+     "sens": "expulsion"
+    },
+    {
+     "lemme": "خُرُوج",
+     "sens": "sortie"
+    },
+    {
+     "lemme": "مُخْرَج",
+     "sens": "sortie (lieu ou manière de sortir)"
+    },
+    {
+     "lemme": "اسْتَخْرَجَ",
+     "sens": "extraire"
+    },
+    {
+     "lemme": "مُخْرِج",
+     "sens": "celui qui fait sortir"
+    },
+    {
+     "lemme": "خارِج",
+     "sens": "celui qui sort"
+    },
+    {
+     "lemme": "خَرْج",
+     "sens": "tribut, rétribution"
+    },
+    {
+     "lemme": "خَراج",
+     "sens": "rétribution"
+    },
+    {
+     "lemme": "مَخْرَج",
+     "sens": "issue"
+    }
+   ]
+  },
+  {
+   "racine": "ظهر",
+   "sens": "apparaître ; dos",
+   "lemmes": [
+    {
+     "lemme": "ظَهْر",
+     "sens": "dos"
+    },
+    {
+     "lemme": "ظَهَرَ",
+     "sens": "apparaître ; l'emporter"
+    },
+    {
+     "lemme": "ظاهِر",
+     "sens": "apparent, extérieur"
+    },
+    {
+     "lemme": "أَظْهَرَ",
+     "sens": "manifester, faire triompher"
+    },
+    {
+     "lemme": "ظاهَرُ",
+     "sens": "soutenir ; répudier (par le zihâr)",
+     "forme": "ظاهَرَ"
+    },
+    {
+     "lemme": "ظَهِير",
+     "sens": "soutien, auxiliaire"
+    },
+    {
+     "lemme": "تَظاهَرُ",
+     "sens": "se liguer, se prêter main-forte",
+     "forme": "تَظاهَرَ"
+    },
+    {
+     "lemme": "ظاهِرَة",
+     "sens": "(fém.) apparente"
+    },
+    {
+     "lemme": "ظِهْرِيّ",
+     "sens": "(jeté) derrière le dos"
+    },
+    {
+     "lemme": "ظَهِيرَة",
+     "sens": "midi"
+    }
+   ]
+  },
+  {
+   "racine": "حسن",
+   "sens": "beau, bon",
+   "lemmes": [
+    {
+     "lemme": "مُحْسِن",
+     "sens": "bienfaisant"
+    },
+    {
+     "lemme": "أَحْسَن",
+     "sens": "meilleur, plus beau"
+    },
+    {
+     "lemme": "حَسَنَة",
+     "sens": "bonne action, bienfait"
+    },
+    {
+     "lemme": "أَحْسَنَ",
+     "sens": "bien faire, faire le bien"
+    },
+    {
+     "lemme": "حَسَن",
+     "sens": "beau, bon"
+    },
+    {
+     "lemme": "حُسْنَى",
+     "sens": "(fém.) la plus belle (récompense) ; les plus beaux (noms)"
+    },
+    {
+     "lemme": "حُسْن",
+     "sens": "beauté, bonté"
+    },
+    {
+     "lemme": "إِحْسان",
+     "sens": "bienfaisance, excellence"
+    },
+    {
+     "lemme": "حَسُنَ",
+     "sens": "être beau, être bon"
+    },
+    {
+     "lemme": "حُسْنَيَيْن",
+     "masquer": true
+    },
+    {
+     "lemme": "مُحْسِنَة",
+     "sens": "(fém.) bienfaisante"
+    }
+   ]
+  },
+  {
+   "racine": "كبر",
+   "sens": "grand",
+   "lemmes": [
+    {
+     "lemme": "اسْتَكْبَرَ",
+     "sens": "s'enorgueillir, se croire grand"
+    },
+    {
+     "lemme": "كَبِير",
+     "sens": "grand"
+    },
+    {
+     "lemme": "أَكْبَر",
+     "sens": "plus grand"
+    },
+    {
+     "lemme": "كَبُرَ",
+     "sens": "être grand ; être grave"
+    },
+    {
+     "lemme": "كَبِيرَة",
+     "sens": "(fém.) grande ; péché grave"
+    },
+    {
+     "lemme": "مُتَكَبِّر",
+     "sens": "orgueilleux"
+    },
+    {
+     "lemme": "كُبْرَى",
+     "sens": "(fém.) la plus grande"
+    },
+    {
+     "lemme": "كِبَر",
+     "sens": "vieillesse"
+    },
+    {
+     "lemme": "مُسْتَكْبِر",
+     "sens": "arrogant"
+    },
+    {
+     "lemme": "كَبِّرْ",
+     "sens": "magnifier, proclamer la grandeur",
+     "forme": "كَبَّرَ"
+    },
+    {
+     "lemme": "يَتَكَبَّرُ",
+     "sens": "s'enorgueillir",
+     "forme": "تَكَبَّرَ"
+    },
+    {
+     "lemme": "كِبْرِياء",
+     "sens": "grandeur, suprématie"
+    },
+    {
+     "lemme": "كِبْر",
+     "sens": "orgueil ; la plus grande part"
+    },
+    {
+     "lemme": "اسْتِكْبار",
+     "sens": "arrogance"
+    },
+    {
+     "lemme": "أَكْبَرْ",
+     "sens": "trouver grand, admirer",
+     "forme": "أَكْبَرَ"
+    },
+    {
+     "lemme": "تَكْبِير",
+     "sens": "proclamation de la grandeur"
+    },
+    {
+     "lemme": "كُبَراء",
+     "sens": "(pl.) les grands, les notables"
+    },
+    {
+     "lemme": "كُبّار",
+     "sens": "immense"
+    }
+   ]
+  },
+  {
+   "racine": "قرب",
+   "sens": "proche",
+   "lemmes": [
+    {
+     "lemme": "قَرِيب",
+     "sens": "proche"
+    },
+    {
+     "lemme": "أَقْرَب",
+     "sens": "plus proche"
+    },
+    {
+     "lemme": "قُرْبَى",
+     "sens": "proches parents, parenté"
+    },
+    {
+     "lemme": "يَقْرَبُ",
+     "sens": "s'approcher de",
+     "forme": "قَرِبَ"
+    },
+    {
+     "lemme": "مُقَرَّب",
+     "sens": "rapproché (de Dieu)"
+    },
+    {
+     "lemme": "قَرَّبَ",
+     "sens": "rapprocher ; offrir"
+    },
+    {
+     "lemme": "اقْتَرَبَ",
+     "sens": "s'approcher, être imminent"
+    },
+    {
+     "lemme": "قُرْبان",
+     "sens": "offrande"
+    },
+    {
+     "lemme": "قُرُبَة",
+     "sens": "moyen de se rapprocher"
+    },
+    {
+     "lemme": "قُرْبَة",
+     "sens": "moyen de se rapprocher"
+    },
+    {
+     "lemme": "مَقْرَبَة",
+     "sens": "parenté"
+    }
+   ]
+  },
+  {
+   "racine": "جمع",
+   "sens": "rassembler",
+   "lemmes": [
+    {
+     "lemme": "جَمِيع",
+     "sens": "tous, ensemble"
+    },
+    {
+     "lemme": "أَجْمَع",
+     "sens": "tous (sans exception)"
+    },
+    {
+     "lemme": "جَمَعَ",
+     "sens": "rassembler"
+    },
+    {
+     "lemme": "جَمْع",
+     "sens": "rassemblement, foule"
+    },
+    {
+     "lemme": "أَجْمَعُ",
+     "sens": "décider, se mettre d'accord",
+     "forme": "أَجْمَعَ"
+    },
+    {
+     "lemme": "جامِع",
+     "sens": "celui qui rassemble"
+    },
+    {
+     "lemme": "مَجْمُوع",
+     "sens": "rassemblé"
+    },
+    {
+     "lemme": "اجْتَمَعُ",
+     "sens": "se réunir",
+     "forme": "اجْتَمَعَ"
+    },
+    {
+     "lemme": "مَجْمَع",
+     "sens": "confluent, lieu de rencontre"
+    },
+    {
+     "lemme": "مُجْتَمِع",
+     "sens": "réuni"
+    },
+    {
+     "lemme": "جُمُعَة",
+     "sens": "vendredi (jour du rassemblement)"
+    }
+   ]
+  },
+  {
+   "racine": "ملك",
+   "sens": "posséder, régner",
+   "lemmes": [
+    {
+     "lemme": "مَلَك",
+     "sens": "ange"
+    },
+    {
+     "lemme": "مُلْك",
+     "sens": "royauté, pouvoir"
+    },
+    {
+     "lemme": "مَلَكَتْ",
+     "sens": "posséder",
+     "forme": "مَلَكَ"
+    },
+    {
+     "lemme": "مَلِك",
+     "sens": "roi"
+    },
+    {
+     "lemme": "مالِك",
+     "sens": "maître, possesseur"
+    },
+    {
+     "lemme": "مَلَكُوت",
+     "sens": "royaume, souveraineté"
+    },
+    {
+     "lemme": "مَمْلُوك",
+     "sens": "possédé (esclave)"
+    },
+    {
+     "lemme": "مَلْك",
+     "sens": "plein gré, pouvoir"
+    },
+    {
+     "lemme": "مَلِيك",
+     "sens": "souverain"
+    }
+   ]
+  },
+  {
+   "racine": "سمع",
+   "sens": "entendre",
+   "lemmes": [
+    {
+     "lemme": "سَمِعَ",
+     "sens": "entendre"
+    },
+    {
+     "lemme": "سَمِيع",
+     "sens": "qui entend tout"
+    },
+    {
+     "lemme": "سَمْع",
+     "sens": "ouïe"
+    },
+    {
+     "lemme": "اسْتَمَعَ",
+     "sens": "écouter (prêter l'oreille)"
+    },
+    {
+     "lemme": "أَسْمَعَ",
+     "sens": "faire entendre"
+    },
+    {
+     "lemme": "سَمّاع",
+     "sens": "qui écoute avidement"
+    },
+    {
+     "lemme": "مُسْتَمِع",
+     "sens": "auditeur, qui écoute"
+    },
+    {
+     "lemme": "مُسْمَع",
+     "sens": "à qui l'on fait entendre"
+    },
+    {
+     "lemme": "مُسْمِع",
+     "sens": "celui qui fait entendre"
+    },
+    {
+     "lemme": "يَسَّمَّعُ",
+     "masquer": true
+    }
+   ]
+  },
+  {
+   "racine": "بصر",
+   "sens": "voir, discerner",
+   "lemmes": [
+    {
+     "lemme": "بَصِير",
+     "sens": "clairvoyant, qui voit tout"
+    },
+    {
+     "lemme": "بَصَر",
+     "sens": "vue, regard"
+    },
+    {
+     "lemme": "أَبْصَرَ",
+     "sens": "voir, apercevoir"
+    },
+    {
+     "lemme": "بَصِيرَة",
+     "sens": "clairvoyance ; preuve évidente"
+    },
+    {
+     "lemme": "مُبْصِر",
+     "sens": "celui qui voit clair"
+    },
+    {
+     "lemme": "مُبْصِرَة",
+     "sens": "(fém.) visible, éclairante"
+    },
+    {
+     "lemme": "بَصُرَتْ",
+     "sens": "apercevoir",
+     "forme": "بَصُرَ"
+    },
+    {
+     "lemme": "مُسْتَبْصِر",
+     "sens": "perspicace"
+    },
+    {
+     "lemme": "تَبْصِرَة",
+     "sens": "éclairage, leçon"
+    },
+    {
+     "lemme": "يُبَصَّرُ",
+     "sens": "faire voir, montrer",
+     "forme": "بَصَّرَ"
+    }
+   ]
+  },
+  {
+   "racine": "نظر",
+   "sens": "regarder ; attendre",
+   "lemmes": [
+    {
+     "lemme": "نَظَرَ",
+     "sens": "regarder, considérer"
+    },
+    {
+     "lemme": "يُنظَرُ",
+     "sens": "accorder un délai",
+     "forme": "أَنظَرَ"
+    },
+    {
+     "lemme": "يَنتَظِرُ",
+     "sens": "attendre",
+     "forme": "انتَظَرَ"
+    },
+    {
+     "lemme": "مُنتَظِر",
+     "sens": "celui qui attend"
+    },
+    {
+     "lemme": "مُنظَر",
+     "sens": "à qui l'on accorde un délai"
+    },
+    {
+     "lemme": "ناظِر",
+     "sens": "celui qui regarde"
+    },
+    {
+     "lemme": "ناظِرَة",
+     "sens": "(fém.) qui regarde"
+    },
+    {
+     "lemme": "نَظِرَة",
+     "sens": "délai, sursis"
+    },
+    {
+     "lemme": "نَظْرَة",
+     "sens": "un regard"
+    },
+    {
+     "lemme": "نَظَر",
+     "sens": "regard"
+    }
+   ]
+  },
+  {
+   "racine": "شهد",
+   "sens": "être présent, témoigner",
+   "lemmes": [
+    {
+     "lemme": "شَهِيد",
+     "sens": "témoin ; martyr"
+    },
+    {
+     "lemme": "شَهِدَ",
+     "sens": "témoigner ; être présent"
+    },
+    {
+     "lemme": "شَهادَة",
+     "sens": "témoignage"
+    },
+    {
+     "lemme": "شاهِد",
+     "sens": "témoin"
+    },
+    {
+     "lemme": "أَشْهَدَ",
+     "sens": "prendre à témoin"
+    },
+    {
+     "lemme": "مَشْهُود",
+     "sens": "attesté (dont on est témoin)"
+    },
+    {
+     "lemme": "اسْتَشْهِدُ",
+     "sens": "appeler à témoigner",
+     "forme": "اسْتَشْهَدَ"
+    },
+    {
+     "lemme": "مَشْهَد",
+     "sens": "spectacle, scène"
+    }
+   ]
+  },
+  {
+   "racine": "عرف",
+   "sens": "connaître",
+   "lemmes": [
+    {
+     "lemme": "مَعْرُوف",
+     "sens": "convenable, le bien (ce qui est reconnu)"
+    },
+    {
+     "lemme": "عَرَفَ",
+     "sens": "connaître, reconnaître"
+    },
+    {
+     "lemme": "اعْتَرَفُ",
+     "sens": "avouer, reconnaître (sa faute)",
+     "forme": "اعْتَرَفَ"
+    },
+    {
+     "lemme": "أَعْراف",
+     "sens": "(pl.) hauteurs (al-A'râf)"
+    },
+    {
+     "lemme": "عُرْف",
+     "sens": "le bien ; à la file"
+    },
+    {
+     "lemme": "يَتَعارَفُ",
+     "sens": "se connaître mutuellement",
+     "forme": "تَعارَفَ"
+    },
+    {
+     "lemme": "عَرَّفَ",
+     "sens": "faire connaître"
+    },
+    {
+     "lemme": "عَرَفات",
+     "sens": "Arafat"
+    },
+    {
+     "lemme": "مَعْرُوفَة",
+     "sens": "(fém.) connue, convenable"
+    }
+   ]
+  },
+  {
+   "racine": "حفظ",
+   "sens": "garder, préserver",
+   "lemmes": [
+    {
+     "lemme": "حافِظ",
+     "sens": "gardien"
+    },
+    {
+     "lemme": "حَفِيظ",
+     "sens": "gardien vigilant"
+    },
+    {
+     "lemme": "حَفِظَ",
+     "sens": "garder, préserver"
+    },
+    {
+     "lemme": "يُحافِظُ",
+     "sens": "veiller sur, observer avec assiduité",
+     "forme": "حافَظَ"
+    },
+    {
+     "lemme": "حِفْظ",
+     "sens": "garde, protection"
+    },
+    {
+     "lemme": "حافِظَة",
+     "sens": "(fém.) gardienne"
+    },
+    {
+     "lemme": "مَحْفُوظ",
+     "sens": "préservé, gardé"
+    },
+    {
+     "lemme": "اسْتُحْفِظُ",
+     "sens": "confier la garde",
+     "forme": "اسْتَحْفَظَ"
+    }
+   ]
+  },
+  {
+   "racine": "رسل",
+   "sens": "envoyer",
+   "lemmes": [
+    {
+     "lemme": "رَسُول",
+     "sens": "messager"
+    },
+    {
+     "lemme": "أَرْسَلَ",
+     "sens": "envoyer"
+    },
+    {
+     "lemme": "مُرْسَل",
+     "sens": "envoyé"
+    },
+    {
+     "lemme": "رِسالَة",
+     "sens": "message"
+    },
+    {
+     "lemme": "مُرْسِل",
+     "sens": "celui qui envoie"
+    },
+    {
+     "lemme": "مُرْسِلَة",
+     "sens": "(fém.) celle qui envoie"
+    },
+    {
+     "lemme": "مُرْسَلَة",
+     "sens": "(fém.) envoyée"
+    }
+   ]
+  },
+  {
+   "racine": "قدر",
+   "sens": "pouvoir ; mesurer",
+   "lemmes": [
+    {
+     "lemme": "قَدِير",
+     "sens": "omnipotent"
+    },
+    {
+     "lemme": "قَدَرَ",
+     "sens": "pouvoir ; mesurer, restreindre"
+    },
+    {
+     "lemme": "قَدَّرَ",
+     "sens": "déterminer, décréter"
+    },
+    {
+     "lemme": "قادِر",
+     "sens": "capable"
+    },
+    {
+     "lemme": "قَدَر",
+     "sens": "décret, mesure"
+    },
+    {
+     "lemme": "قَدْر",
+     "sens": "valeur ; juste mesure (laylat al-qadr)"
+    },
+    {
+     "lemme": "تَقْدِير",
+     "sens": "détermination, décret"
+    },
+    {
+     "lemme": "مُقْتَدِر",
+     "sens": "tout-puissant"
+    },
+    {
+     "lemme": "مِقْدار",
+     "sens": "mesure, quantité"
+    },
+    {
+     "lemme": "مَقْدُور",
+     "sens": "décrété"
+    },
+    {
+     "lemme": "قُدُور",
+     "sens": "(pl.) marmites"
+    }
+   ]
+  },
+  {
+   "racine": "بشر",
+   "sens": "annoncer ; peau, être humain",
+   "lemmes": [
+    {
+     "lemme": "بُشِّرَ",
+     "sens": "annoncer une bonne nouvelle",
+     "forme": "بَشَّرَ"
+    },
+    {
+     "lemme": "بَشَر",
+     "sens": "être humain"
+    },
+    {
+     "lemme": "بُشْرَى",
+     "sens": "bonne nouvelle"
+    },
+    {
+     "lemme": "بَشِير",
+     "sens": "annonciateur"
+    },
+    {
+     "lemme": "مُبَشِّر",
+     "sens": "annonciateur de bonne nouvelle"
+    },
+    {
+     "lemme": "يَسْتَبْشِرُ",
+     "sens": "se réjouir (d'une bonne nouvelle)",
+     "forme": "اسْتَبْشَرَ"
+    },
+    {
+     "lemme": "بُشْر",
+     "sens": "annonciateurs (les vents)"
+    },
+    {
+     "lemme": "باشِرُ",
+     "sens": "approcher (son épouse)",
+     "forme": "باشَرَ"
+    },
+    {
+     "lemme": "مُبَشِّرَة",
+     "sens": "(fém.) annonciatrice"
+    },
+    {
+     "lemme": "أَبْشِرُ",
+     "sens": "se réjouir",
+     "forme": "أَبْشَرَ"
+    },
+    {
+     "lemme": "مُسْتَبْشِرَة",
+     "sens": "(fém.) réjouie"
+    }
+   ]
+  },
+  {
+   "racine": "سجد",
+   "sens": "se prosterner",
+   "lemmes": [
+    {
+     "lemme": "سَجَدَ",
+     "sens": "se prosterner"
+    },
+    {
+     "lemme": "مَسْجِد",
+     "sens": "lieu de prosternation, mosquée"
+    },
+    {
+     "lemme": "ساجِد",
+     "sens": "prosterné"
+    },
+    {
+     "lemme": "سُجُود",
+     "sens": "prosternation"
+    }
+   ]
+  }
+ ]
+}

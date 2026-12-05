@@ -1,0 +1,737 @@
+[
+ {
+  "id": "v1",
+  "wazn": "فَعَلَ",
+  "type": "verbe",
+  "forme": 1,
+  "titre": "Forme I",
+  "explication": "Le verbe de base : l'idée de la racine, sans nuance ajoutée. La voyelle de la 2e lettre varie (فَعَلَ, فَعِلَ, فَعُلَ) et ne se devine pas : elle s'apprend avec chaque verbe.",
+  "alt": [
+   "فَعِلَ",
+   "فَعُلَ"
+  ],
+  "pos": "V"
+ },
+ {
+  "id": "v2",
+  "wazn": "فَعَّلَ",
+  "type": "verbe",
+  "forme": 2,
+  "titre": "Forme II",
+  "explication": "On redouble la 2e lettre (chadda) : l'action devient intensive ou causative, « faire faire ». عَلِمَ savoir → عَلَّمَ enseigner, faire savoir.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v3",
+  "wazn": "فاعَلَ",
+  "type": "verbe",
+  "forme": 3,
+  "titre": "Forme III",
+  "explication": "On allonge la 1re voyelle : l'action est dirigée vers quelqu'un, souvent avec effort. قَتَلَ tuer → قاتَلَ combattre (contre).",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v4",
+  "wazn": "أَفْعَلَ",
+  "type": "verbe",
+  "forme": 4,
+  "titre": "Forme IV",
+  "explication": "Un أَ s'ajoute devant : sens causatif. نَزَلَ descendre → أَنزَلَ faire descendre.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v5",
+  "wazn": "تَفَعَّلَ",
+  "type": "verbe",
+  "forme": 5,
+  "titre": "Forme V",
+  "explication": "La forme II précédée de تَ : on fait l'action sur soi. عَلَّمَ enseigner → تَعَلَّمَ apprendre (se faire enseigner).",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v6",
+  "wazn": "تَفاعَلَ",
+  "type": "verbe",
+  "forme": 6,
+  "titre": "Forme VI",
+  "explication": "La forme III précédée de تَ : action réciproque, entre plusieurs. عَرَفَ connaître → تَعارَفَ se connaître mutuellement.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v7",
+  "wazn": "انفَعَلَ",
+  "type": "verbe",
+  "forme": 7,
+  "titre": "Forme VII",
+  "explication": "Préfixe اِنْ : sens passif ou réfléchi, la chose « se fait ». فَجَرَ fendre → انفَجَرَ jaillir ; قَلَبَ retourner → انقَلَبَ se retourner.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v8",
+  "wazn": "افْتَعَلَ",
+  "type": "verbe",
+  "forme": 8,
+  "titre": "Forme VIII",
+  "explication": "Un تَ s'insère après la 1re lettre : action faite pour soi ou avec effort. قَرُبَ être proche → اقْتَرَبَ s'approcher. Après ص ض ط ظ, ce تَ devient طَ ; après د ذ ز, il devient دَ.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v9",
+  "wazn": "افْعَلَّ",
+  "type": "verbe",
+  "forme": 9,
+  "titre": "Forme IX",
+  "explication": "Rare : couleurs et défauts physiques. احْمَرَّ devenir rouge.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "v10",
+  "wazn": "اسْتَفْعَلَ",
+  "type": "verbe",
+  "forme": 10,
+  "titre": "Forme X",
+  "explication": "Préfixe اِسْتَ : demander l'action, ou estimer que la chose est ainsi. غَفَرَ pardonner → اسْتَغْفَرَ demander pardon ; كَبُرَ être grand → اسْتَكْبَرَ se croire grand.",
+  "alt": [],
+  "pos": "V"
+ },
+ {
+  "id": "pa1",
+  "wazn": "فاعِل",
+  "type": "participe actif",
+  "forme": 1,
+  "titre": "Participe actif I",
+  "explication": "Celui qui fait l'action. كَتَبَ écrire → كاتِب celui qui écrit.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp1",
+  "wazn": "مَفْعُول",
+  "type": "participe passif",
+  "forme": 1,
+  "titre": "Participe passif I",
+  "explication": "Ce qui subit l'action. كَتَبَ écrire → مَكْتُوب ce qui est écrit.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa2",
+  "wazn": "مُفَعِّل",
+  "type": "participe actif",
+  "forme": 2,
+  "titre": "Participe actif II",
+  "explication": "Celui qui fait l'action de la forme II. ذَكَّرَ rappeler → مُذَكِّر celui qui rappelle.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp2",
+  "wazn": "مُفَعَّل",
+  "type": "participe passif",
+  "forme": 2,
+  "titre": "Participe passif II",
+  "explication": "Ce qui subit l'action de la forme II. قَرَّبَ rapprocher → مُقَرَّب celui qu'on a rapproché.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa3",
+  "wazn": "مُفاعِل",
+  "type": "participe actif",
+  "forme": 3,
+  "titre": "Participe actif III",
+  "explication": "Celui qui fait l'action de la forme III. هاجَرَ émigrer → مُهاجِر émigré.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp3",
+  "wazn": "مُفاعَل",
+  "type": "participe passif",
+  "forme": 3,
+  "titre": "Participe passif III",
+  "explication": "Ce qui subit l'action de la forme III. بارَكَ bénir → مُبارَك béni.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa4",
+  "wazn": "مُفْعِل",
+  "type": "participe actif",
+  "forme": 4,
+  "titre": "Participe actif IV",
+  "explication": "Celui qui fait l'action de la forme IV. أَسْلَمَ se soumettre → مُسْلِم celui qui se soumet ; أَحْسَنَ bien faire → مُحْسِن bienfaisant.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp4",
+  "wazn": "مُفْعَل",
+  "type": "participe passif",
+  "forme": 4,
+  "titre": "Participe passif IV",
+  "explication": "Ce qui subit l'action de la forme IV. أَرْسَلَ envoyer → مُرْسَل envoyé.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa5",
+  "wazn": "مُتَفَعِّل",
+  "type": "participe actif",
+  "forme": 5,
+  "titre": "Participe actif V",
+  "explication": "Celui qui fait l'action de la forme V. تَكَبَّرَ s'enorgueillir → مُتَكَبِّر orgueilleux.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp5",
+  "wazn": "مُتَفَعَّل",
+  "type": "participe passif",
+  "forme": 5,
+  "titre": "Participe passif V",
+  "explication": "Participe passif de la forme V, souvent un nom de lieu ou de moment.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa6",
+  "wazn": "مُتَفاعِل",
+  "type": "participe actif",
+  "forme": 6,
+  "titre": "Participe actif VI",
+  "explication": "Celui qui fait l'action de la forme VI. تَشابَهَ se ressembler → مُتَشابِه semblable.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa7",
+  "wazn": "مُنفَعِل",
+  "type": "participe actif",
+  "forme": 7,
+  "titre": "Participe actif VII",
+  "explication": "Celui à qui l'action de la forme VII arrive.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp7",
+  "wazn": "مُنفَعَل",
+  "type": "participe passif",
+  "forme": 7,
+  "titre": "Participe passif VII",
+  "explication": "Souvent un nom de lieu : مُنقَلَب le lieu du retour.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa8",
+  "wazn": "مُفْتَعِل",
+  "type": "participe actif",
+  "forme": 8,
+  "titre": "Participe actif VIII",
+  "explication": "Celui qui fait l'action de la forme VIII. انتَظَرَ attendre → مُنتَظِر celui qui attend.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp8",
+  "wazn": "مُفْتَعَل",
+  "type": "participe passif",
+  "forme": 8,
+  "titre": "Participe passif VIII",
+  "explication": "Ce qui subit l'action de la forme VIII, ou le lieu de l'action.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pa10",
+  "wazn": "مُسْتَفْعِل",
+  "type": "participe actif",
+  "forme": 10,
+  "titre": "Participe actif X",
+  "explication": "Celui qui fait l'action de la forme X. اسْتَكْبَرَ s'enorgueillir → مُسْتَكْبِر arrogant.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "pp10",
+  "wazn": "مُسْتَفْعَل",
+  "type": "participe passif",
+  "forme": 10,
+  "titre": "Participe passif X",
+  "explication": "Ce qui subit l'action de la forme X. مُسْتَضْعَف celui qu'on tient pour faible.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma2",
+  "wazn": "تَفْعِيل",
+  "type": "nom d'action",
+  "forme": 2,
+  "titre": "Nom d'action II",
+  "explication": "Le fait d'accomplir l'action de la forme II. نَزَّلَ faire descendre → تَنزِيل révélation.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma2b",
+  "wazn": "تَفْعِلَة",
+  "type": "nom d'action",
+  "forme": 2,
+  "titre": "Nom d'action II (variante)",
+  "explication": "Variante du nom d'action de la forme II. ذَكَّرَ rappeler → تَذْكِرَة rappel.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma3",
+  "wazn": "مُفاعَلَة",
+  "type": "nom d'action",
+  "forme": 3,
+  "titre": "Nom d'action III",
+  "explication": "Le fait d'accomplir l'action de la forme III. La forme III a aussi un nom d'action en فِعال : قِتال combat.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma4",
+  "wazn": "إِفْعال",
+  "type": "nom d'action",
+  "forme": 4,
+  "titre": "Nom d'action IV",
+  "explication": "Le fait d'accomplir l'action de la forme IV. أَسْلَمَ se soumettre → إِسْلام soumission.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma5",
+  "wazn": "تَفَعُّل",
+  "type": "nom d'action",
+  "forme": 5,
+  "titre": "Nom d'action V",
+  "explication": "Le fait d'accomplir l'action de la forme V. تَقَلَّبَ se retourner → تَقَلُّب allées et venues.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma6",
+  "wazn": "تَفاعُل",
+  "type": "nom d'action",
+  "forme": 6,
+  "titre": "Nom d'action VI",
+  "explication": "Le fait d'accomplir ensemble l'action de la forme VI.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma7",
+  "wazn": "انفِعال",
+  "type": "nom d'action",
+  "forme": 7,
+  "titre": "Nom d'action VII",
+  "explication": "Le fait que l'action de la forme VII se produise.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma8",
+  "wazn": "افْتِعال",
+  "type": "nom d'action",
+  "forme": 8,
+  "titre": "Nom d'action VIII",
+  "explication": "Le fait d'accomplir l'action de la forme VIII. اخْتِلاق invention, fabrication.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ma10",
+  "wazn": "اسْتِفْعال",
+  "type": "nom d'action",
+  "forme": 10,
+  "titre": "Nom d'action X",
+  "explication": "Le fait d'accomplir l'action de la forme X. اسْتَغْفَرَ demander pardon → اسْتِغْفار demande de pardon.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fal",
+  "wazn": "فَعْل",
+  "type": "nom d'action",
+  "forme": 1,
+  "titre": "فَعْل",
+  "explication": "Nom d'action très fréquent de la forme I, ou nom simple. نَصَرَ secourir → نَصْر secours.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fil",
+  "wazn": "فِعْل",
+  "type": "nom d'action",
+  "forme": 1,
+  "titre": "فِعْل",
+  "explication": "Nom d'action ou nom simple. عَلِمَ savoir → عِلْم science ; ذَكَرَ mentionner → ذِكْر rappel.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "ful",
+  "wazn": "فُعْل",
+  "type": "nom d'action",
+  "forme": 1,
+  "titre": "فُعْل",
+  "explication": "Nom d'action ou nom abstrait. حَكَمَ juger → حُكْم jugement ; كَفَرَ renier → كُفْر mécréance.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faal",
+  "wazn": "فَعَل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فَعَل",
+  "explication": "Nom concret ou abstrait. بَشَر être humain ; قَدَر décret.",
+  "alt": [
+   "فَعِل"
+  ],
+  "pos": "N"
+ },
+ {
+  "id": "fiaal",
+  "wazn": "فِعال",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فِعال",
+  "explication": "Nom (كِتاب livre) ou nom d'action de la forme III (قِتال combat).",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faaal",
+  "wazn": "فَعال",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فَعال",
+  "explication": "Nom ou nom d'action. سَلام paix.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fiaala",
+  "wazn": "فِعالَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فِعالَة",
+  "explication": "Nom d'une activité ou d'une fonction. رِسالَة message ; عِبادَة adoration.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faaala",
+  "wazn": "فَعالَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فَعالَة",
+  "explication": "Nom d'action ou de qualité. شَهادَة témoignage.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fail",
+  "wazn": "فَعِيل",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فَعِيل",
+  "explication": "Adjectif de qualité durable, très souvent un nom divin. رَحِمَ faire miséricorde → رَحِيم miséricordieux ; عَلِمَ savoir → عَلِيم omniscient.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faul",
+  "wazn": "فَعُول",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فَعُول",
+  "explication": "Intensif : qui fait l'action beaucoup et souvent. غَفَرَ pardonner → غَفُور qui pardonne abondamment.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faaal_i",
+  "wazn": "فَعّال",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فَعّال",
+  "explication": "Intensif ou métier : qui fait l'action sans cesse. غَفّار grand pardonneur ; رَزّاق grand pourvoyeur.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fuul",
+  "wazn": "فُعُول",
+  "type": "nom d'action",
+  "forme": 1,
+  "titre": "فُعُول",
+  "explication": "Nom d'action ou pluriel. خَرَجَ sortir → خُرُوج sortie ; سُجُود prosternation.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "afal",
+  "wazn": "أَفْعَل",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "أَفْعَل",
+  "explication": "Élatif : « plus… », « le plus… ». كَبِير grand → أَكْبَر plus grand ; عَلِيم → أَعْلَم qui sait le mieux.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fula",
+  "wazn": "فُعْلَى",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فُعْلَى",
+  "explication": "Élatif féminin (كُبْرَى la plus grande) ou nom abstrait (بُشْرَى bonne nouvelle).",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fila_a",
+  "wazn": "فِعْلَى",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فِعْلَى",
+  "explication": "Nom abstrait. ذِكْرَى rappel, souvenir.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mafal",
+  "wazn": "مَفْعَل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "مَفْعَل",
+  "explication": "Nom de lieu ou de moment : là où l'action se fait. خَرَجَ sortir → مَخْرَج issue ; شَهِدَ être présent → مَشْهَد scène.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mafil",
+  "wazn": "مَفْعِل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "مَفْعِل",
+  "explication": "Nom de lieu (variante). سَجَدَ se prosterner → مَسْجِد le lieu où l'on se prosterne.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mafala",
+  "wazn": "مَفْعَلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "مَفْعَلَة",
+  "explication": "Nom de lieu ou nom abstrait. رَحِمَ → مَرْحَمَة compassion.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mafila",
+  "wazn": "مَفْعِلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "مَفْعِلَة",
+  "explication": "Nom abstrait. غَفَرَ pardonner → مَغْفِرَة pardon.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mifal",
+  "wazn": "مِفْعال",
+  "type": "nom",
+  "forme": 1,
+  "titre": "مِفْعال",
+  "explication": "Instrument ou mesure. قَدَرَ mesurer → مِقْدار mesure.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fala",
+  "wazn": "فَعْلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فَعْلَة",
+  "explication": "Une fois (nom d'unité) ou nom abstrait. نَظْرَة un regard ; رَحْمَة miséricorde.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fila",
+  "wazn": "فِعْلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فِعْلَة",
+  "explication": "Nom abstrait ou de manière. حِكْمَة sagesse.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fula2",
+  "wazn": "فُعْلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فُعْلَة",
+  "explication": "Nom abstrait. قُرْبَة moyen de se rapprocher.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fulan",
+  "wazn": "فُعْلان",
+  "type": "nom d'action",
+  "forme": 1,
+  "titre": "فُعْلان",
+  "explication": "Nom d'action. غَفَرَ pardonner → غُفْران pardon ; قُرْبان offrande.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "falan",
+  "wazn": "فَعْلان",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فَعْلان",
+  "explication": "Adjectif intense : qui est pleinement dans cet état. رَحْمٰن le Tout Miséricordieux.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "mafail",
+  "wazn": "مَفاعِل",
+  "type": "pluriel",
+  "forme": 1,
+  "titre": "مَفاعِل",
+  "explication": "Pluriel brisé des noms commençant par مَ. مَنزِل demeure → مَنازِل demeures.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "afaal",
+  "wazn": "أَفْعال",
+  "type": "pluriel",
+  "forme": 1,
+  "titre": "أَفْعال",
+  "explication": "Pluriel brisé très fréquent. رَحِم matrice → أَرْحام.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fuala",
+  "wazn": "فُعَلاء",
+  "type": "pluriel",
+  "forme": 1,
+  "titre": "فُعَلاء",
+  "explication": "Pluriel brisé, souvent de personnes. كَبِير → كُبَراء les grands.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fawail",
+  "wazn": "فَواعِل",
+  "type": "pluriel",
+  "forme": 1,
+  "titre": "فَواعِل",
+  "explication": "Pluriel brisé (souvent de féminins en فاعِلَة). كافِرَة → كَوافِر.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fala_pl",
+  "wazn": "فَعْلَى",
+  "type": "pluriel",
+  "forme": 1,
+  "titre": "فَعْلَى",
+  "explication": "Pluriel brisé (victimes, malades). قَتِيل tué → قَتْلَى.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fuul_c",
+  "wazn": "فُعُل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فُعُل",
+  "explication": "Nom abstrait ou concret. خُلُق caractère ; نُزُل hospitalité.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fial",
+  "wazn": "فِعَل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فِعَل",
+  "explication": "Nom abstrait. كِبَر vieillesse.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faal_n",
+  "wazn": "فاعَل",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فاعَل",
+  "explication": "Nom (souvent d'objet ou d'ensemble). عالَم monde.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fuula",
+  "wazn": "فُعُلَة",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فُعُلَة",
+  "explication": "Nom. ظُلُمَة ténèbres ; جُمُعَة vendredi.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fiiil",
+  "wazn": "فِعِّيل",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فِعِّيل",
+  "explication": "Intensif très fort : qui possède la qualité au plus haut point. صِدِّيق très véridique.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "fuaal",
+  "wazn": "فُعّال",
+  "type": "adjectif",
+  "forme": 1,
+  "titre": "فُعّال",
+  "explication": "Intensif : à l'extrême. كُبّار immense.",
+  "alt": [],
+  "pos": "N"
+ },
+ {
+  "id": "faaluut",
+  "wazn": "فَعَلُوت",
+  "type": "nom",
+  "forme": 1,
+  "titre": "فَعَلُوت",
+  "explication": "Nom abstrait de grandeur. مَلَكُوت royaume, souveraineté.",
+  "alt": [],
+  "pos": "N"
+ }
+]
